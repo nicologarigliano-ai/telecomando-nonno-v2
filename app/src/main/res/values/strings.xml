@@ -1,0 +1,4 @@
+﻿<resources>
+    <string name="app_name">Telecomando Nonno</string>
+    <string name="accessibility_service_description">Permette di controllare la TV a distanza e aprire DAZN per il nonno.</string>
+</resources>
